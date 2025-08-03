@@ -1,0 +1,2 @@
+cannot find g2o
+sudo apt install ros-noetic-libg2o

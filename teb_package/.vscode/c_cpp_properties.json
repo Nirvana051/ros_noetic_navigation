@@ -1,0 +1,56 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/leo/navigation_ws/devel/include/**",
+        "/home/leo/catkin_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/amcl/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/base_local_planner/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/carrot_planner/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/clear_costmap_recovery/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/costmap_2d/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/costmap_converter-master/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/dwa_local_planner/include/**",
+        "/home/leo/catkin_ws/src/fastlio_modified/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/global_planner/include/**",
+        "/home/leo/catkin_ws/src/insta360_ros_driver/include/**",
+        "/home/leo/catkin_ws/src/livox_camera_calib/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/map_server/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/move_base_flex-noetic/mbf_abstract_core/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/move_base_flex-noetic/mbf_abstract_nav/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/move_base_flex-noetic/mbf_costmap_core/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/move_base_flex-noetic/mbf_costmap_nav/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/move_base_flex-noetic/mbf_simple_nav/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/move_base_flex-noetic/mbf_utility/include/**",
+        "/home/leo/catkin_ws/src/Motor_LiDAR_Calib/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/move_base/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/move_slow_and_clear/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/nav_core/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/navfn/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/rotate_recovery/include/**",
+        "/home/leo/catkin_ws/src/seeker1/include/**",
+        "/home/leo/navigation_ws/src/teb_package/src/teb_local_planner-noetic-devel/include/**",
+        "/home/leo/catkin_ws/src/unitree_ros/unitree_controller/include/**",
+        "/home/leo/catkin_ws/src/unitree_guide/unitree_guide/include/**",
+        "/home/leo/catkin_ws/src/unitree_ros/unitree_legged_control/include/**",
+        "/home/leo/catkin_ws/src/unitree_ros_to_real/unitree_legged_real/include/**",
+        "/home/leo/catkin_ws/src/unitree_legged_sdk/include/**",
+        "/home/leo/catkin_ws/src/unitree_guide/unitree_actuator_sdk/unitree_motor_ctrl/include/**",
+        "/home/leo/navigation_ws/src/navigation-noetic-devel/voxel_grid/include/**",
+        "/home/leo/catkin_ws/src/wpr_simulation/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
